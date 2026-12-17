@@ -1,0 +1,6 @@
+{
+  "name": "Clearlist",
+  "description": "An interactive to-do list application with local storage persistence for adding, editing, completing, filtering, and organizing daily tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
